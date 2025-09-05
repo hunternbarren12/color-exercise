@@ -1,0 +1,41 @@
+/* Color Name */
+h1 {
+  color: blue;
+  background-color: red;
+}
+
+/* Hexadecimal */
+h2 {
+  color: #00ff99;
+  background-color: #ff9900;
+}
+
+/* Hexadecimal Shorthand */
+h3 {
+  color: #ff0;  /* yellow */
+  background-color: #ff0; 
+}
+
+/* Hexadecimal with Transparency */
+h4 {
+  color: #008000ff;  /* fully opaque green */
+  background-color: #00800044; /* translucent green */
+}
+
+/* Hexadecimal with Transparency Shorthand */
+h5 {
+  color: #00fF;  /* solid blue */
+  background-color: #00f8; /* blue with transparency */
+}
+
+/* RGB */
+h6 {
+  color: rgb(128, 0, 128); /* purple */
+  background-color: rgb(75, 0, 130);
+}
+
+/* RGBA */
+p {
+  color: rgba(255, 105, 180, 1); /* hotpink */
+  background-color: rgba(255, 105, 180, 0.4);
+}
